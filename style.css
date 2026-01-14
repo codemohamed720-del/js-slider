@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Teko:wght@300..700&display=swap');
+
+
+:root{
+    --background:#faebd7;
+    --light-orange:#f9aa44;
+    --beige:#ceb99d;
+}
+
+body{
+    background: var(--background);
+    font-family: "Teko", sans-serif;
+
+}
+
+#main{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.slider{
+    width: 800px;
+    padding: 0 40px;
+    position: relative;
+
+}
+.slider .slides .slide img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.slider .slides .slide .content p{
+    margin: 15px 0;
+    line-height: 1.6;
+
+}
+.slider .slides .slide .content .qoute{
+color: var(--light-orange);
+font-size: 36px;
+margin: 10px 0 30px;
+
+}
+.slider .slides .slide .content .name{
+    font-size: 24px;
+    font-weight: 600;
+
+}
+.slider .slides .slide .content .job{
+    display: block;
+    font-size: 16px;
+    margin: 10px 0 20px;
+    color: #333;
+}
+
+.next,.prev{
+position: absolute;
+top: 50%;
+border: none;
+background: var(--beige);
+color: white;
+width: 40PX;
+height: 40PX;
+border-radius: 50%;
+cursor: pointer;
+
+}
+
+.prev{
+
+    left: -30px;
+
+}
+.next{
+right: -30px;
+}
+
+.dots{
+    margin-top: 20px;
+    text-align: center;
+
+}
+.dots .dot{
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: var(--beige);
+    border-radius: 50% ;
+    margin: 5px;
+    cursor: pointer;
+}
+.dots .dot.active{
+    background: var(--light-orange);
+}
+
+.slider .slides .slide{
+display: none;
+}
+.slider .slides .slide.active{
+    display: block;
+
+}
+
+@media (max-width:528px) {
+    
+    .slider{
+        width: 300px;
+    }
+    
+.slider .slides .slide .content .qoute{
+font-size: 27px;
+}
+.slider .slides .slide .content .name{
+    font-size: 19px;
+    font-weight: 500;
+
+}
+.slider .slides .slide img{
+    width: 150px;
+    height: 150px;
+}
+.slider .slides .slide .content p{
+  font-size: 13px;
+}
+    
+}
